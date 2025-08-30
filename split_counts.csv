@@ -1,0 +1,4 @@
+split,images,labels,images_pct,labels_pct,images_to_labels_ratio
+train,11713,11713,70.00,70.00,1.0000
+valid,3346,3346,20.00,20.00,1.0000
+test,1674,1674,10.00,10.00,1.0000

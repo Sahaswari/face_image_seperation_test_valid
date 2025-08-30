@@ -1,0 +1,79 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+.env/
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs & temp
+*.log
+logs/
+.tmp/
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+
+# System / misc
+*.bak
+*.old
+
+# Cache
+*.cache/
+.cache/
+pytest_cache/
+
+# Large raw dataset files (keep structure, ignore contents) - adjust as needed
+# Comment out if you intentionally want to version raw data.
+dataset/images/*
+dataset/labels/*
+!dataset/.gitkeep
+
+# Generated split outputs (keep label/image structure optional)
+face_04/train/images/*
+face_04/train/labels/*
+face_04/valid/images/*
+face_04/valid/labels/*
+face_04/test/images/*
+face_04/test/labels/*
+
+# Keep summary artifacts if desired (uncomment to ignore)
+# face_04/split_distribution.png
+# face_04/split_counts.csv
+
+# Matplotlib cache
+.matplotlib/
+
+# Windows specific
+Desktop.ini
+
+# Python coverage / testing
+.coverage
+htmlcov/
+coverage.xml
+
+# PIP / pip-tools
+pip-wheel-metadata/
+
+# Local secrets (if any)
+secret*.json
+*.key
+*.pem
